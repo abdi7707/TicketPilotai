@@ -1,0 +1,6 @@
+{
+  "name": "TicketPilot AI",
+  "description": "Gemini-Powered Tool-Calling Agent for SkillMe Week 1",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
